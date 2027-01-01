@@ -1,61 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galeria</title>
-    <link rel="stylesheet" href="galeria.css">
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:100" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Galeria | IGSA</title>
+    <link rel="icon" href="Imagem/img.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <div class="container-header">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="Imagem/img.webp" alt="">
-                    <h1>IGSA</h1>
-                </a>
-            </div>
-            <div class="mensagem" onclick="mensagem(1)">
-                <img class="envelopelogo" src="Imagem/envelope.png" alt="">
-                <h1>Mensagem do dia</h1>
-            </div>
-        </div>
+        <a class="logo" href="index.html#inicio"><img src="Imagem/img.webp" alt=""><span>IGSA</span></a>
+        <button id="abrir-dia" type="button"><img src="Imagem/envelope.png" alt="">Mensagem do dia</button>
     </header>
     <main>
         <section class="galeria">
-            <h1>NOSSA GALERIA</h1>
-            <div class="galeria-fotos">
-                <img src="Imagem/img24.jpg" alt="">
-                <img src="Imagem/img23.jpg" alt="">
-                <img src="Imagem/img22.jpg" alt="">
-                <img src="Imagem/img21.jpg" alt="">
-                <img src="Imagem/img20.jpg" alt="">
-                <img src="Imagem/img19.jpg" alt="">
-                <img src="Imagem/img18.jpg" alt="">
-                <img src="Imagem/img17.jpg" alt="">
-                <img src="Imagem/img16.jpg" alt="">
-                <img src="Imagem/img15.jpg" alt="">
-                <img src="Imagem/img14.jpg" alt="">
-                <img src="Imagem/img13.jpg" alt="">
-                <img src="Imagem/img12.jpg" alt="">
-                <img src="Imagem/img11.jpg" alt="">
-                <img src="Imagem/foto.jpg" alt="">
-                <img src="Imagem/img9.jpg" alt="">
-                <img src="Imagem/img8.jpg" alt="">
-                <img src="Imagem/img7.jpg" alt="">
-                <img src="Imagem/img6.jpg" alt="">
-                <img src="Imagem/img5.jpg" alt="">
-                <img src="Imagem/img4.jpg" alt="">
-                <img src="Imagem/img3.jpg" alt="">
-                <img src="Imagem/img2.jpg" alt="">
-                <img src="Imagem/img1.jpg" alt="">
+            <h1>Nossa galeria</h1>
+            <div class="mural">
+                <button class="foto" type="button" data-grande="Imagem/img24.jpg"><img src="Imagem/mini/img24.jpg" width="450" height="800" loading="lazy" alt="Foto 1 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img23.jpg"><img src="Imagem/mini/img23.jpg" width="450" height="800" loading="lazy" alt="Foto 2 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img22.jpg"><img src="Imagem/mini/img22.jpg" width="450" height="800" loading="lazy" alt="Foto 3 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img21.jpg"><img src="Imagem/mini/img21.jpg" width="450" height="800" loading="lazy" alt="Foto 4 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img20.jpg"><img src="Imagem/mini/img20.jpg" width="450" height="800" loading="lazy" alt="Foto 5 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img19.jpg"><img src="Imagem/mini/img19.jpg" width="450" height="800" loading="lazy" alt="Foto 6 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img18.jpg"><img src="Imagem/mini/img18.jpg" width="450" height="800" loading="lazy" alt="Foto 7 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img17.jpg"><img src="Imagem/mini/img17.jpg" width="450" height="800" loading="lazy" alt="Foto 8 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img16.jpg"><img src="Imagem/mini/img16.jpg" width="450" height="800" loading="lazy" alt="Foto 9 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img15.jpg"><img src="Imagem/mini/img15.jpg" width="450" height="800" loading="lazy" alt="Foto 10 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img14.jpg"><img src="Imagem/mini/img14.jpg" width="450" height="800" loading="lazy" alt="Foto 11 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img13.jpg"><img src="Imagem/mini/img13.jpg" width="450" height="800" loading="lazy" alt="Foto 12 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img12.jpg"><img src="Imagem/mini/img12.jpg" width="800" height="450" loading="lazy" alt="Foto 13 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img11.jpg"><img src="Imagem/mini/img11.jpg" width="800" height="450" loading="lazy" alt="Foto 14 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/foto.jpg"><img src="Imagem/mini/foto.jpg" width="450" height="800" loading="lazy" alt="Foto 15 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img9.jpg"><img src="Imagem/mini/img9.jpg" width="450" height="800" loading="lazy" alt="Foto 16 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img8.jpg"><img src="Imagem/mini/img8.jpg" width="800" height="450" loading="lazy" alt="Foto 17 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img7.jpg"><img src="Imagem/mini/img7.jpg" width="450" height="800" loading="lazy" alt="Foto 18 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img6.jpg"><img src="Imagem/mini/img6.jpg" width="450" height="800" loading="lazy" alt="Foto 19 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img5.jpg"><img src="Imagem/mini/img5.jpg" width="450" height="800" loading="lazy" alt="Foto 20 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img4.jpg"><img src="Imagem/mini/img4.jpg" width="450" height="800" loading="lazy" alt="Foto 21 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img3.jpg"><img src="Imagem/mini/img3.jpg" width="599" height="800" loading="lazy" alt="Foto 22 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img2.jpg"><img src="Imagem/mini/img2.jpg" width="450" height="800" loading="lazy" alt="Foto 23 da galeria, ampliar"></button>
+                <button class="foto" type="button" data-grande="Imagem/img1.jpg"><img src="Imagem/mini/img1.jpg" width="800" height="450" loading="lazy" alt="Foto 24 da galeria, ampliar"></button>
             </div>
+            <a class="botao" href="index.html#inicio">Voltar ao início</a>
         </section>
     </main>
+
     <footer>
-        <h1>MENSAGEM A SARA</h1>
-        <h2>Sara, desde que nos apaixonamos e começamos a sair, cada momento que passamos juntos se tornou um ponto muito importante na minha vida, eu agradeço muito por você fazer parte da minha vida. Esse site foi só uma das demonstrações de amor que eu tenho por você e, com certeza, pretendo fazer mais coisas do tipo, por que <strong>eu te amo muito.</strong></h2>
+        <h2>Mensagem a Sara</h2>
+        <p>Sara, desde que nos apaixonamos e começamos a sair, cada momento que passamos juntos se tornou um ponto muito importante na minha vida, eu agradeço muito por você fazer parte da minha vida. Esse site foi só uma das demonstrações de amor que eu tenho por você e, com certeza, pretendo fazer mais coisas do tipo, porque <strong>eu te amo muito.</strong></p>
     </footer>
+
+    <dialog id="carta" aria-labelledby="carta-titulo">
+        <div class="envelope" aria-hidden="true"></div>
+        <div class="papel" tabindex="0">
+            <h2 id="carta-titulo"></h2>
+            <div id="carta-texto"></div>
+        </div>
+        <button class="botao fechar" type="button">Fechar</button>
+    </dialog>
+
+    <dialog id="visor" aria-label="Foto ampliada">
+        <img id="visor-img" alt="">
+        <div class="controles">
+            <button id="anterior" type="button">Anterior</button>
+            <span id="visor-conta"></span>
+            <button id="proxima" type="button">Próxima</button>
+            <button class="fechar" type="button">Fechar</button>
+        </div>
+    </dialog>
+
+    <script src="mensagens.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
